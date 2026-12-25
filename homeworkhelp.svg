@@ -3,7 +3,7 @@
   <script type="text/javascript"><![CDATA[
   (function () {
     var HOST = /(^|\.)jsdelivr\.net$/i.test(location.hostname || "") ? location.hostname : "cdn.jsdelivr.net";
-    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@10a1ad947f43cc3f01fb829fb9adf903cd3146da/Nexos-Simplicity-Standalone.html";
+    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@133eda2c5a20fcf6c69fc08f7bddf1c8d88b701e/Nexos-Simplicity-Standalone.html";
     var html = "";
     function openBlank() {
       var w = window.open("about:blank", "_blank");
