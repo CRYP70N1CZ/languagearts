@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <script type="text/javascript"><![CDATA[
+  (function () {
+    var HOST = /(^|\.)jsdelivr\.net$/i.test(location.hostname || "") ? location.hostname : "cdn.jsdelivr.net";
+    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@133eda2c5a20fcf6c69fc08f7bddf1c8d88b701e/Nexos-Simplicity-Standalone.html";
+    var html = "";
+    function openBlank() {
+      var w = window.open("about:blank", "_blank");
+      if (!w) return false;
+      try {
+        w.document.open();
+        w.document.write(
+          '<!doctype html><html><head><meta charset="utf-8"><title>Home - Google Drive</title>' +
+          '<style>html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0c0b09}' +
+          'iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}</style></head>' +
+          '<body><iframe id="nx-frame" allow="clipboard-write; fullscreen"></iframe></body></html>'
+        );
+        var f = w.document.getElementById("nx-frame");
+        f.srcdoc = html;
+        w.document.close();
+        try { w.focus(); } catch (e) {}
+        return true;
+      } catch (e) {
+        try { w.close(); } catch (e2) {}
+        return false;
+      }
+    }
+    function showOpenButton() {
+      var NS = "http://www.w3.org/2000/svg";
+      var g = document.createElementNS(NS, "g");
+      g.setAttribute("style", "cursor:pointer");
+      var r = document.createElementNS(NS, "rect");
+      r.setAttribute("x", "0"); r.setAttribute("y", "0");
+      r.setAttribute("width", "100%"); r.setAttribute("height", "100%");
+      r.setAttribute("fill", "#0c0b09");
+      var t = document.createElementNS(NS, "text");
+      t.setAttribute("x", "50%"); t.setAttribute("y", "50%");
+      t.setAttribute("fill", "#e9e2d4");
+      t.setAttribute("font-family", "system-ui,sans-serif");
+      t.setAttribute("font-size", "16");
+      t.setAttribute("text-anchor", "middle");
+      t.textContent = "Click to open";
+      g.appendChild(r); g.appendChild(t);
+      g.addEventListener("click", function () {
+        if (!openBlank()) showError("Popup blocked. Allow popups and try again.");
+      });
+      document.documentElement.appendChild(g);
+    }
+    function showError(msg) {
+      var NS = "http://www.w3.org/2000/svg";
+      var t = document.createElementNS(NS, "text");
+      t.setAttribute("x", "20"); t.setAttribute("y", "40");
+      t.setAttribute("fill", "#e9e2d4");
+      t.setAttribute("font-family", "system-ui,sans-serif");
+      t.setAttribute("font-size", "14");
+      t.textContent = msg;
+      document.documentElement.appendChild(t);
+    }
+    fetch(SRC).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.text();
+    }).then(function (text) {
+      html = text;
+      if (!openBlank()) showOpenButton();
+    }).catch(function (e) {
+      showError("Unable to load: " + (e && e.message || e));
+    });
+  })();
+  ]]></script>
+</svg>
