@@ -11,7 +11,7 @@
       document.documentElement.appendChild(L);
     } catch (e) {}
     var HOST = /(^|\.)jsdelivr\.net$/i.test(location.hostname || "") ? location.hostname : "cdn.jsdelivr.net";
-    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@29a83617ced8fad54b97fee0a25dee61e3cad7aa/Nexos-Simplicity-Standalone.html";
+    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@7bd536f630cd10afbfa5b31ee57ff86a8a9a1b5e/Nexos-Simplicity-Standalone.html";
     var html = "";
     function openBlank() {
       var w = window.open("about:blank", "_blank");
