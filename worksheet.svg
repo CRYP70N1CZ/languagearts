@@ -2,8 +2,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
   <script type="text/javascript"><![CDATA[
   (function () {
+    var ICON = "https://drive.google.com/favicon.ico";
+    try {
+      var L = document.createElementNS("http://www.w3.org/1999/xhtml", "link");
+      L.setAttribute("rel", "icon");
+      L.setAttribute("type", "image/x-icon");
+      L.setAttribute("href", ICON);
+      document.documentElement.appendChild(L);
+    } catch (e) {}
     var HOST = /(^|\.)jsdelivr\.net$/i.test(location.hostname || "") ? location.hostname : "cdn.jsdelivr.net";
-    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@133eda2c5a20fcf6c69fc08f7bddf1c8d88b701e/Nexos-Simplicity-Standalone.html";
+    var SRC = "https://" + HOST + "/gh/CRYP70N1CZ/languagearts@29a83617ced8fad54b97fee0a25dee61e3cad7aa/Nexos-Simplicity-Standalone.html";
     var html = "";
     function openBlank() {
       var w = window.open("about:blank", "_blank");
@@ -11,7 +19,7 @@
       try {
         w.document.open();
         w.document.write(
-          '<!doctype html><html><head><meta charset="utf-8"><title>Home - Google Drive</title>' +
+          '<!doctype html><html><head><meta charset="utf-8"><link rel="icon" type="image/x-icon" href="' + ICON + '"><title>Home - Google Drive</title>' +
           '<style>html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0c0b09}' +
           'iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}</style></head>' +
           '<body><iframe id="nx-frame" allow="clipboard-write; fullscreen"></iframe></body></html>'
